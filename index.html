@@ -24,7 +24,10 @@ nav a:hover,nav a:focus-visible{background:var(--accent);color:#fff;outline:none
 .hero .when{display:inline-block;background:var(--accent);color:#fff;font:800 22px 'Barlow Condensed',sans-serif;text-transform:uppercase;padding:4px 12px;margin-bottom:14px}
 .hero h1{font-size:clamp(52px,11vw,124px);font-weight:800}
 .hero p{margin:12px 0 0;font-size:19px;max-width:560px}
-.hero2 img{display:block;width:100%;height:min(62vw,560px);object-fit:cover;object-position:50% 78%}
+.hero2{max-width:1100px;margin:0 auto}
+.herofig{position:relative}
+.herofig>img:first-child{display:block;width:100%;height:auto}
+.herologo{position:absolute;top:3%;right:2.5%;width:38%;height:auto}
 .hero2 .band{background:#111;color:#fff;padding:22px 0 26px;border-bottom:6px solid var(--accent)}
 .hero2 .when{display:inline-block;background:var(--accent);color:#fff;font:800 22px 'Barlow Condensed',sans-serif;text-transform:uppercase;padding:4px 12px;margin-bottom:12px}
 .hero2 p{margin:12px 0 0;font-size:19px;color:#e8e8e2}
@@ -105,10 +108,9 @@ footer .photo{height:210px}
 }
 @media print{nav{display:none}.hero{min-height:260px}section{break-inside:avoid-page}}
 </style></head><body>
-<header class="top"><img src="images/logo-cc1785.jpg" alt="Cycling Club 1785"></header>
 <nav><div class="wrap"><a href="#crew">Crew</a><a href="#programma">Programma</a><a href="#ritten">Ritten</a><a href="#praktisch">Praktisch</a></div></nav>
 
-<div class="hero2"><img src="images/groep-kapel.jpg" alt="De groep renners voor de Kapelmuurkapel in Geraardsbergen"><div class="band"><div class="wrap"><span class="when">Vrijdag 12 – zondag 14 maart 2027</span><h1>Stage Vlaamse Ardennen</h1><p>Drie dagen fietsen, eten bij Kris, samen op stage in Geraardsbergen</p></div></div></div>
+<div class="hero2"><div class="herofig"><img src="images/groep-kapel.jpg" alt="De groep renners voor de Kapelmuurkapel in Geraardsbergen"><img class="herologo" src="images/logo-cc1785.png" alt="Cycling Club 1785"></div><div class="band"><div class="wrap"><span class="when">Vrijdag 12 – zondag 14 maart 2027</span><h1>Stage Vlaamse Ardennen</h1><p>Drie dagen fietsen, eten bij Kris, samen op stage in Geraardsbergen</p></div></div></div>
 
 <main class="wrap">
 <section id="locatie"><h2>Locatie</h2>
